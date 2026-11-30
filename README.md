@@ -54,7 +54,7 @@ Dependencies of `surface_path_planning` (also listed in `surface.repos`):
 | [`graph_core`](https://github.com/JRL-CARI-CNR-UNIBS/graph_core/tree/master) | `master` |
 | [`graph_display`](https://github.com/JRL-CARI-CNR-UNIBS/graph_display/tree/ros2) | `ros2` |
 | [`mirrt_star`](https://github.com/JRL-CARI-CNR-UNIBS/mirrt_star/tree/master) | `master` |
-| [`moveit_collision_checker`](https://github.com/JRL-CARI-CNR-UNIBS/moveit_collision_checker/tree/removing_cnr_logger_and_params) | `removing_cnr_logger_and_params` |
+| [`moveit_collision_checker`](https://github.com/JRL-CARI-CNR-UNIBS/moveit_collision_checker/tree/master) | `master` |
 | [`collision_check_server`](https://github.com/JRL-CARI-CNR-UNIBS/collision_check_server/tree/master) | `master` |
 | [`ik_solver`](https://github.com/JRL-CARI-CNR-UNIBS/ik_solver/tree/master) | `master` |
 | [`ik_solver_msgs`](https://github.com/JRL-CARI-CNR-UNIBS/ik_solver_msgs/tree/master) | `master` |
