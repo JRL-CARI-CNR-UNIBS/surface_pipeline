@@ -8,7 +8,7 @@ repositories:
   surface_reconstruction:
     type: git
     url: https://github.com/JRL-CARI-CNR-UNIBS/surface_reconstruction.git
-    version: docs/api-documentation
+    version: master
   surface_reconstruction_msgs:
     type: git
     url: https://github.com/JRL-CARI-CNR-UNIBS/surface_reconstruction_msgs.git
@@ -16,7 +16,7 @@ repositories:
   surface_raster_planner:
     type: git
     url: https://github.com/JRL-CARI-CNR-UNIBS/surface_raster_planner.git
-    version: docs/api-documentation
+    version: master
   surface_raster_planner_msgs:
     type: git
     url: https://github.com/JRL-CARI-CNR-UNIBS/surface_raster_planner_msgs.git
@@ -24,7 +24,7 @@ repositories:
   surface_path_planning:
     type: git
     url: https://github.com/JRL-CARI-CNR-UNIBS/surface_path_planning
-    version: removing_cnr_logger_and_params
+    version: master
   surface_path_planning_msgs:
     type: git
     url: https://github.com/JRL-CARI-CNR-UNIBS/surface_path_planning_msgs.git
