@@ -35,7 +35,7 @@ This repository contains no code. It provides:
 | [`surface_reconstruction`](https://github.com/JRL-CARI-CNR-UNIBS/surface_reconstruction/tree/master) | Merges the clouds acquired from different robot poses and reconstructs a mesh (MLS + Poisson) | [README](https://github.com/JRL-CARI-CNR-UNIBS/surface_reconstruction/blob/master/README.md) · [Tutorial](https://github.com/JRL-CARI-CNR-UNIBS/surface_reconstruction/blob/master/docs/TUTORIAL.md) · [API](https://github.com/JRL-CARI-CNR-UNIBS/surface_reconstruction/blob/master/docs/API.md) |
 | [`surface_raster_planner`](https://github.com/JRL-CARI-CNR-UNIBS/surface_raster_planner/tree/master) | Raster (serpentine) tool path over the mesh, by PCA and ray casting | [README](https://github.com/JRL-CARI-CNR-UNIBS/surface_raster_planner/blob/master/README.md) · [Tutorial](https://github.com/JRL-CARI-CNR-UNIBS/surface_raster_planner/blob/master/docs/TUTORIAL.md) · [API](https://github.com/JRL-CARI-CNR-UNIBS/surface_raster_planner/blob/master/docs/API.md) |
 | [`surface_path_planning`](https://github.com/JRL-CARI-CNR-UNIBS/surface_path_planning/tree/master) | Converts the tool path into a joint path exploiting the task redundancy | [README](https://github.com/JRL-CARI-CNR-UNIBS/surface_path_planning/blob/master/README.md) · [Tutorial](https://github.com/JRL-CARI-CNR-UNIBS/surface_path_planning/blob/master/docs/TUTORIAL.md) · [API](https://github.com/JRL-CARI-CNR-UNIBS/surface_path_planning/blob/master/docs/API.md) |
-| [`time_parametrization`](https://github.com/JRL-CARI-CNR-UNIBS/time_parametrization/tree/docs/api-documentation) | Time parametrization of the joint path | [README](https://github.com/JRL-CARI-CNR-UNIBS/time_parametrization/blob/docs/api-documentation/README.md) · [Tutorial](https://github.com/JRL-CARI-CNR-UNIBS/time_parametrization/blob/docs/api-documentation/docs/TUTORIAL.md) · [API](https://github.com/JRL-CARI-CNR-UNIBS/time_parametrization/blob/docs/api-documentation/docs/API.md) |
+| [`time_parametrization`](https://github.com/JRL-CARI-CNR-UNIBS/time_parametrization/tree/master) | Time parametrization of the joint path | [README](https://github.com/JRL-CARI-CNR-UNIBS/time_parametrization/blob/master/README.md) · [Tutorial](https://github.com/JRL-CARI-CNR-UNIBS/time_parametrization/blob/master/docs/TUTORIAL.md) · [API](https://github.com/JRL-CARI-CNR-UNIBS/time_parametrization/blob/master/docs/API.md) |
 | [`surface_gui`](https://github.com/JRL-CARI-CNR-UNIBS/surface_gui/tree/master) | Rviz 2 panel that drives the whole pipeline | [README](https://github.com/JRL-CARI-CNR-UNIBS/surface_gui/blob/master/README.md) |
 
 Interface packages (messages, services, actions):
@@ -51,15 +51,15 @@ Dependencies of `surface_path_planning` (also listed in `surface.repos`):
 
 | Repository | Branch |
 |---|---|
-| [`graph_core`](https://github.com/JRL-CARI-CNR-UNIBS/graph_core/tree/removing_cnr_logger_and_params) | `removing_cnr_logger_and_params` |
+| [`graph_core`](https://github.com/JRL-CARI-CNR-UNIBS/graph_core/tree/master) | `master` |
 | [`graph_display`](https://github.com/JRL-CARI-CNR-UNIBS/graph_display/tree/ros2) | `ros2` |
-| [`mirrt_star`](https://github.com/JRL-CARI-CNR-UNIBS/mirrt_star/tree/removing_cnr_logger_and_params) | `removing_cnr_logger_and_params` |
+| [`mirrt_star`](https://github.com/JRL-CARI-CNR-UNIBS/mirrt_star/tree/master) | `master` |
 | [`moveit_collision_checker`](https://github.com/JRL-CARI-CNR-UNIBS/moveit_collision_checker/tree/removing_cnr_logger_and_params) | `removing_cnr_logger_and_params` |
-| [`collision_check_server`](https://github.com/JRL-CARI-CNR-UNIBS/collision_check_server/tree/removing_cnr_logger_and_params) | `removing_cnr_logger_and_params` |
-| [`ik_solver`](https://github.com/JRL-CARI-CNR-UNIBS/ik_solver/tree/removing_cnr_logger_and_params) | `removing_cnr_logger_and_params` |
+| [`collision_check_server`](https://github.com/JRL-CARI-CNR-UNIBS/collision_check_server/tree/master) | `master` |
+| [`ik_solver`](https://github.com/JRL-CARI-CNR-UNIBS/ik_solver/tree/master) | `master` |
 | [`ik_solver_msgs`](https://github.com/JRL-CARI-CNR-UNIBS/ik_solver_msgs/tree/master) | `master` |
-| [`ur_ik_solver`](https://github.com/JRL-CARI-CNR-UNIBS/ur_ik_solver/tree/removing_cnr_logger_and_params) | `removing_cnr_logger_and_params` |
-| [`parallel_multigoal_planner`](https://github.com/JRL-CARI-CNR-UNIBS/parallel_multigoal_planner/tree/removing_cnr_logger_and_params) | `removing_cnr_logger_and_params` |
+| [`ur_ik_solver`](https://github.com/JRL-CARI-CNR-UNIBS/ur_ik_solver/tree/master) | `master` |
+| [`parallel_multigoal_planner`](https://github.com/JRL-CARI-CNR-UNIBS/parallel_multigoal_planner/tree/master) | `master` |
 | [`parallel_multigoal_planner_msgs`](https://github.com/JRL-CARI-CNR-UNIBS/parallel_multigoal_planner_msgs/tree/master) | `master` |
 | [`cnr_class_loader`](https://github.com/JRL-CARI-CNR-UNIBS/cnr_class_loader/tree/modern_cmake) | `modern_cmake` |
 

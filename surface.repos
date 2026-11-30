@@ -36,7 +36,7 @@ repositories:
   time_parametrization:
     type: git
     url: https://github.com/JRL-CARI-CNR-UNIBS/time_parametrization
-    version: docs/api-documentation
+    version: master
   time_parametrization_msgs:
     type: git
     url: https://github.com/JRL-CARI-CNR-UNIBS/time_parametrization_msgs
@@ -49,7 +49,7 @@ repositories:
   graph_core:
     type: git
     url: https://github.com/JRL-CARI-CNR-UNIBS/graph_core.git
-    version: removing_cnr_logger_and_params
+    version: master
   graph_display:
     type: git
     url: https://github.com/JRL-CARI-CNR-UNIBS/graph_display.git
@@ -57,7 +57,7 @@ repositories:
   mirrt_star:
     type: git
     url: https://github.com/JRL-CARI-CNR-UNIBS/mirrt_star
-    version: removing_cnr_logger_and_params
+    version: master
   moveit_collision_checker:
     type: git
     url: https://github.com/JRL-CARI-CNR-UNIBS/moveit_collision_checker.git
@@ -65,11 +65,11 @@ repositories:
   collision_check_server:
     type: git
     url: https://github.com/JRL-CARI-CNR-UNIBS/collision_check_server
-    version: removing_cnr_logger_and_params
+    version: master
   ik_solver:
     type: git
     url: https://github.com/JRL-CARI-CNR-UNIBS/ik_solver
-    version: removing_cnr_logger_and_params
+    version: master
   ik_solver_msgs:
     type: git
     url: https://github.com/JRL-CARI-CNR-UNIBS/ik_solver_msgs
@@ -77,11 +77,11 @@ repositories:
   ur_ik_solver:
     type: git
     url: https://github.com/JRL-CARI-CNR-UNIBS/ur_ik_solver
-    version: removing_cnr_logger_and_params
+    version: master
   parallel_multigoal_planner:
     type: git
     url: https://github.com/JRL-CARI-CNR-UNIBS/parallel_multigoal_planner.git
-    version: removing_cnr_logger_and_params
+    version: master
   parallel_multigoal_planner_msgs:
     type: git
     url: https://github.com/JRL-CARI-CNR-UNIBS/parallel_multigoal_planner_msgs.git
